@@ -1,5 +1,5 @@
 ---
-description: Connect and control your Luma Surveillance recorders and cameras using the Hikvision integration
+description: Connect and control your Luma Surveillance recorders and cameras using the Hikvision integration.
 ha_release: 2027.1
 ha_domain: luma_surveillance
 ---
