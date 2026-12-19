@@ -64,6 +64,8 @@ This platform has also been confirmed to work with the following Hikvision-based
 - N48PAW (Annke 4K NVR)
 - LUM-510-NVR-8CH (Luma 510 series NVR)
 
+Luma x20 series recorders are not Hikvision-based and may not work with this integration.
+
 {% include integrations/config_flow.md %}
 
 {% configuration_basic %}
