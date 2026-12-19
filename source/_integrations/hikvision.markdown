@@ -62,7 +62,7 @@ This platform has also been confirmed to work with the following Hikvision-based
 
 - N46PCK (Annke H800 4K NVR)
 - N48PAW (Annke 4K NVR)
-- Luma NVRs
+- LUM-510-NVR-8CH (Luma 510 series NVR)
 
 {% include integrations/config_flow.md %}
 
